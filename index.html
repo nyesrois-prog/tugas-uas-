@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Workout Planner - Atur jadwal latihan, hitung kebutuhan kalori dan protein, serta pantau progres fitness.">
-    <title>FitTrack - Workout</title>
+    <title>FitTrack - Dashboard</title>
 </head>
 
 <body>
@@ -30,101 +30,35 @@
     <!-- MAIN CONTENT -->
     <main>
 
-        <!-- WORKOUT SCHEDULE -->
-        <section id="workout">
-            <h2>Jadwal Workout Mingguan</h2>
-            <p>Rencanakan latihan berdasarkan kelompok otot.</p>
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <p>Selamat datang di FitTrack! Pantau perjalanan fitness kamu.</p>
 
-            <div class="workout-schedule">
+            <div class="dashboard-cards">
 
-                <article class="workout-day">
-                    <h3>Senin - Chest & Triceps</h3>
-                    <ul>
-                        <li>Bench Press - 3 x 12</li>
-                        <li>Incline Dumbbell Press - 3 x 12</li>
-                        <li>Cable Fly - 3 x 15</li>
-                        <li>Triceps Pushdown - 3 x 12</li>
-                        <li>Overhead Triceps Extension - 3 x 12</li>
-                    </ul>
-                    <label>
-                        <input type="checkbox" name="workout-day">
-                        Workout Selesai
-                    </label>
+                <article class="card">
+                    <h3>Target Kalori</h3>
+                    <p id="calorie-target">2.000 kcal</p>
+                    <p>Per hari</p>
                 </article>
 
-                <article class="workout-day">
-                    <h3>Selasa - Back & Biceps</h3>
-                    <ul>
-                        <li>Lat Pulldown - 3 x 12</li>
-                        <li>Seated Cable Row - 3 x 12</li>
-                        <li>Barbell Row - 3 x 10</li>
-                        <li>Dumbbell Curl - 3 x 12</li>
-                        <li>Hammer Curl - 3 x 12</li>
-                    </ul>
-                    <label>
-                        <input type="checkbox" name="workout-day">
-                        Workout Selesai
-                    </label>
+                <article class="card">
+                    <h3>Target Protein</h3>
+                    <p id="protein-target">120 gram</p>
+                    <p>Per hari</p>
                 </article>
 
-                <article class="workout-day">
-                    <h3>Rabu - Legs & Abs</h3>
-                    <ul>
-                        <li>Squat - 3 x 12</li>
-                        <li>Leg Press - 3 x 12</li>
-                        <li>Leg Curl - 3 x 12</li>
-                        <li>Calf Raises - 3 x 15</li>
-                        <li>Plank - 3 x 30 detik</li>
-                    </ul>
-                    <label>
-                        <input type="checkbox" name="workout-day">
-                        Workout Selesai
-                    </label>
+                <article class="card">
+                    <h3>Workout Minggu Ini</h3>
+                    <p id="workout-count">0 / 5</p>
+                    <p>Sesi latihan selesai</p>
                 </article>
 
-                <article class="workout-day">
-                    <h3>Kamis - Rest Day</h3>
-                    <p>Istirahat dan pemulihan otot.</p>
-                    <ul>
-                        <li>Stretching ringan</li>
-                        <li>Jalan santai</li>
-                        <li>Recovery</li>
-                    </ul>
-                </article>
-
-                <article class="workout-day">
-                    <h3>Jumat - Chest & Back</h3>
-                    <ul>
-                        <li>Bench Press - 3 x 12</li>
-                        <li>Pull Up - 3 x 10</li>
-                        <li>Incline Press - 3 x 12</li>
-                        <li>Barbell Row - 3 x 12</li>
-                        <li>Face Pull - 3 x 15</li>
-                    </ul>
-                    <label>
-                        <input type="checkbox" name="workout-day">
-                        Workout Selesai
-                    </label>
-                </article>
-
-                <article class="workout-day">
-                    <h3>Sabtu - Shoulders & Arms</h3>
-                    <ul>
-                        <li>Shoulder Press - 3 x 12</li>
-                        <li>Lateral Raises - 3 x 15</li>
-                        <li>Front Raises - 3 x 12</li>
-                        <li>Barbell Curl - 3 x 12</li>
-                        <li>Triceps Extension - 3 x 12</li>
-                    </ul>
-                    <label>
-                        <input type="checkbox" name="workout-day">
-                        Workout Selesai
-                    </label>
-                </article>
-
-                <article class="workout-day">
-                    <h3>Minggu - Full Rest</h3>
-                    <p>Hari istirahat total untuk pemulihan tubuh.</p>
+                <article class="card">
+                    <h3>Berat Badan</h3>
+                    <p id="current-weight">70 kg</p>
+                    <p>Berat badan saat ini</p>
                 </article>
 
             </div>
