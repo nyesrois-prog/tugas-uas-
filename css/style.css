@@ -5,3 +5,17 @@ body { background:var(--bg); color:var(--ink); font:400 1.125rem/1.6 "Times New 
 h1,h2,h3,h4 { line-height:1.2; }
 h2 { font-size:2.25rem; }
 h3 { font-size:1.35rem; }
+
+header, main, footer { padding-inline:max(1.25rem, calc((100% - 1080px) / 2)); }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:1rem 2rem; padding-block:1.5rem 1rem; background:var(--deep); }
+.logo h1 { font-size:clamp(1.6rem, 4vw, 2.5rem); }
+.logo p { font-style:italic; }
+nav ul { display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; list-style:none; }
+a { color:inherit; text-underline-offset:.3em; }
+nav a { display:block; padding:.4rem 0; text-decoration:none; }
+nav a:hover { text-decoration:underline; }
+
+section { padding-block:3rem; border-bottom:1px solid var(--rule); }
+section:last-child { border:0; }
+section > h2 + p { margin-bottom:1.5rem; }
+section > h3 { margin:2.5rem 0 .75rem; }
